@@ -1,43 +1,17 @@
-# Práctica 2 - Flutter Pokédex
+# ielkam_alezhar_otaryou_p1
 
-**Autores:** Oussama Taryous, Iliass El Kamili y Ayman Lezhar
+A new Flutter project.
+<img width="945" height="995" alt="swappy-20251017-230137" src="https://github.com/user-attachments/assets/dd636529-cc7b-409c-b21c-a642fd903a39" />
 
-Este repositorio contiene la solución a la Práctica 2 de IPC, que consiste en una aplicación Flutter estilo Pokédex con autenticación, navegación con iconos y detalle de cada ítem. La app cumple con los requisitos del entregable publicados en los enlaces oficiales.
+## Getting Started
 
-## Características
+This project is a starting point for a Flutter application.
 
-- Pantalla de login para acceder a la app.
-- Visualización de una lista de Pokémon con nombre, icono y número.
-- Acceso al detalle de cada Pokémon pulsando sobre el item.
-- Interfaz atractiva usando Material Design y colores diferenciados por tipo.
+A few resources to get you started if this is your first Flutter project:
 
-## Instalación y ejecución
+- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
+- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
 
-1. Clona este repositorio y entra al directorio del proyecto:
-   git clone <URL-del-repo>
-   cd <nombre-del-repo>
-2. Instala las dependencias:
-   flutter pub get
-3. Lanza la app en Chrome con el terminal:
-   flutter run -d chrome
-   Para producción, añade --release:
-   flutter run -d chrome --release
-4. Al acceder vía Chrome:
-   - Rellena los campos del login.
-   - Aparecerá la lista con iconos y items pulsables.
-   - Pulsa un item para ver el detalle ampliado.
-
-## Imágenes del flujo de la app
-
-> Comentario: Añade aquí las tres imágenes adjuntas para mostrar el login, la lista y el detalle. Ejemplo:
->
-> ![Pantalla de login](img/img1.png)
-> ![Lista Pokédex](img/img2.png)
-> ![Detalle Bulbasaur](img/img3.png)
->
-
-## Tecnologías empleadas
-
-- Flutter (Dart)
-- Ejecución en navegador Chrome usando Flutter web
-- Interfaz responsive
+For help getting started with Flutter development, view the
+[online documentation](https://docs.flutter.dev/), which offers tutorials,
+samples, guidance on mobile development, and a full API reference.

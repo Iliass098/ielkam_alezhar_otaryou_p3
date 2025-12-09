@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import '../models/pokemon_model.dart';
 import 'third_view.dart';
+import '../pages/items_list.dart';
 
 class SecondView extends StatelessWidget {
   const SecondView({super.key});
@@ -17,7 +18,7 @@ class SecondView extends StatelessWidget {
       body: ListView.separated(
         padding: const EdgeInsets.all(20),
         itemCount: pokemons.length,
-        separatorBuilder: (_, __) => const Divider(thickness: 3),
+        separatorBuilder: (_, __) => const Divider(thickness: 2),
         itemBuilder: (context, index) {
           final pkmn = pokemons[index];
           Color bgColor;
@@ -49,6 +50,18 @@ class SecondView extends StatelessWidget {
                 );
               },
             ),
+          );
+        },
+      ),
+
+      // Floating button to open Async Items (Page3)
+      floatingActionButton: FloatingActionButton(
+        backgroundColor: Colors.deepPurple,
+        child: const Icon(Icons.inventory),
+        onPressed: () {
+          Navigator.push(
+            context,
+            MaterialPageRoute(builder: (_) => const ItemsListPage()),
           );
         },
       ),
